@@ -1,5 +1,5 @@
 <p align="right">
-  <sub><a href="./readme.md">繁體中文</a> · <b>English</b></sub>
+  <sub><a href="./readme.md">English</a> · <b>繁體中文</b></sub>
 </p>
 
 <p align="center">
@@ -41,23 +41,23 @@
   </a>
 </p>
 
-### About
+### 關於我
 
-I'm Zack, a second-year student in the **Control Department at Neihu Vocational High School** in Taipei. Outside of class, I enjoy cybersecurity and CTFs, writing code, and maintaining the Traditional Chinese localization for [revision-tool](https://github.com/zackzheng1121/revision-tool_zh_tw).
+我是 Zack，目前就讀於 **內湖高工控制科二年級**，住在台北。課餘時間喜歡玩資安與 CTF、寫程式，也持續維護 [revision-tool](https://github.com/zackzheng1121/revision-tool_zh_tw) 的繁體中文在地化翻譯。
 
-You can find my notes and write-ups at [zack.siiway.org](https://zack.siiway.org), and my school-related projects over at [@zackzheng1121study](https://github.com/zackzheng1121study).<sup><a href="https://github.com/zackzheng98" title="zackzheng98">alt</a></sup>
+筆記與近況主要整理在 [zack.siiway.org](https://zack.siiway.org)，學校相關專案則放在 [@zackzheng1121study](https://github.com/zackzheng1121study)。<sup><a href="https://github.com/zackzheng98" title="zackzheng98">alt</a></sup>
 
-### Certifications
+### 證照
 
-| Certification | Issuer |
+| 證照 | 發證單位 |
 | :--- | :--- |
-| iPAS Information Security Engineer, Associate | Ministry of Economic Affairs, Taiwan |
+| iPAS 資訊安全工程師 初級 | 經濟部 |
 | ITS Cybersecurity | Certiport |
-| Industrial Electronics, Level C | Ministry of Labor, Taiwan |
-| Network Installation, Level C | Ministry of Labor, Taiwan |
-| Computer Hardware Repair, Level C | Ministry of Labor, Taiwan |
+| 工業電子 丙級技術士 | 勞動部 |
+| 網路架設 丙級技術士 | 勞動部 |
+| 電腦硬體裝修 丙級技術士 | 勞動部 |
 
-### Tech Stack
+### 常用技術
 
 <p align="center">
   <picture>
@@ -67,7 +67,7 @@ You can find my notes and write-ups at [zack.siiway.org](https://zack.siiway.org
   </picture>
 </p>
 
-### GitHub Overview
+### GitHub 數據與貢獻
 
 <p align="center">
   <picture>
@@ -93,5 +93,5 @@ You can find my notes and write-ups at [zack.siiway.org](https://zack.siiway.org
 ---
 
 <p align="center">
-  <sub>Taipei, Taiwan · <a href="https://zack.siiway.org">zack.siiway.org</a> · <a href="./readme.md">繁體中文版</a></sub>
+  <sub>Taipei, Taiwan · <a href="https://zack.siiway.org">zack.siiway.org</a> · <a href="./readme.md">English Version</a></sub>
 </p>
