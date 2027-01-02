@@ -1,33 +1,97 @@
-# 👋嗨!歡迎來到我的個人資料! 
+<p align="right">
+  <sub><b>繁體中文</b> · <a href="./readme_en.md">English</a></sub>
+</p>
+
+<p align="center">
+  <a href="https://zack.siiway.org">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+      <img alt="Zack Zheng — Taipei, Control Engineering and Security" src="./assets/banner-light.svg" width="100%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://zack.siiway.org">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Web-zack.siiway.org-1E1D1A?style=flat&logo=googlechrome&logoColor=ECE7DC&labelColor=161614" />
+      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Web-zack.siiway.org-E8E5DA?style=flat&logo=googlechrome&logoColor=141413&labelColor=F2F0E8" />
+      <img alt="Website" src="https://img.shields.io/badge/Web-zack.siiway.org-E8E5DA?style=flat&logo=googlechrome&logoColor=141413&labelColor=F2F0E8" />
+    </picture>
+  </a>
+  <a href="mailto:zackzheng.1121@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-zackzheng.1121%40gmail.com-1E1D1A?style=flat&logo=gmail&logoColor=ECE7DC&labelColor=161614" />
+      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Email-zackzheng.1121%40gmail.com-E8E5DA?style=flat&logo=gmail&logoColor=141413&labelColor=F2F0E8" />
+      <img alt="Email" src="https://img.shields.io/badge/Email-zackzheng.1121%40gmail.com-E8E5DA?style=flat&logo=gmail&logoColor=141413&labelColor=F2F0E8" />
+    </picture>
+  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Discord-zackzheng__online-1E1D1A?style=flat&logo=discord&logoColor=ECE7DC&labelColor=161614" />
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Discord-zackzheng__online-E8E5DA?style=flat&logo=discord&logoColor=141413&labelColor=F2F0E8" />
+    <img alt="Discord: zackzheng_online" src="https://img.shields.io/badge/Discord-zackzheng__online-E8E5DA?style=flat&logo=discord&logoColor=141413&labelColor=F2F0E8" />
+  </picture>
+  <a href="https://github.com/zackzheng1121study">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/School-zackzheng1121study-1E1D1A?style=flat&logo=github&logoColor=ECE7DC&labelColor=161614" />
+      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/School-zackzheng1121study-E8E5DA?style=flat&logo=github&logoColor=141413&labelColor=F2F0E8" />
+      <img alt="School GitHub Account" src="https://img.shields.io/badge/School-zackzheng1121study-E8E5DA?style=flat&logo=github&logoColor=141413&labelColor=F2F0E8" />
+    </picture>
+  </a>
+</p>
+
+### 關於我
+
+我是 Zack，目前就讀於 **內湖高工控制科二年級**，住在台北。課餘時間喜歡玩資安與 CTF、寫程式，也持續維護 [revision-tool](https://github.com/zackzheng1121/revision-tool_zh_tw) 的繁體中文在地化翻譯。
+
+筆記與近況主要整理在 [zack.siiway.org](https://zack.siiway.org)，學校相關專案則放在 [@zackzheng1121study](https://github.com/zackzheng1121study)。<sup><a href="https://github.com/zackzheng98" title="zackzheng98">alt</a></sup>
+
+### 證照
+
+| 證照 | 發證單位 |
+| :--- | :--- |
+| iPAS 資訊安全工程師 初級 | 經濟部 |
+| ITS Cybersecurity | Certiport |
+| 工業電子 丙級技術士 | 勞動部 |
+| 網路架設 丙級技術士 | 勞動部 |
+| 電腦硬體裝修 丙級技術士 | 勞動部 |
+
+### 常用技術
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,cs,cpp,ts,js,astro,dart,git&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,cs,cpp,ts,js,astro,dart,git&theme=light" />
+    <img alt="Tech Stack: Python, C#, C++, TypeScript, JavaScript, Astro, Dart, Git" src="https://skillicons.dev/icons?i=py,cs,cpp,ts,js,astro,dart,git&theme=light" />
+  </picture>
+</p>
+
+### GitHub 數據與貢獻
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=zackzheng1121&custom_title=GitHub%20Stats&show_icons=true&rank_icon=github&hide_border=true&bg_color=00000000&title_color=ECE7DC&text_color=B0AA9E&icon_color=E08A6D&ring_color=E08A6D" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api?username=zackzheng1121&custom_title=GitHub%20Stats&show_icons=true&rank_icon=github&hide_border=true&bg_color=00000000&title_color=141413&text_color=55544F&icon_color=B5552F&ring_color=B5552F" />
+    <img alt="zackzheng1121's GitHub stats" src="https://github-readme-stats-fast.vercel.app/api?username=zackzheng1121&custom_title=GitHub%20Stats&show_icons=true&rank_icon=github&hide_border=true&bg_color=00000000&title_color=141413&text_color=55544F&icon_color=B5552F&ring_color=B5552F" height="164" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=zackzheng1121&layout=compact&hide_border=true&bg_color=00000000&title_color=ECE7DC&text_color=B0AA9E" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=zackzheng1121&layout=compact&hide_border=true&bg_color=00000000&title_color=141413&text_color=55544F" />
+    <img alt="zackzheng1121's top languages" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=zackzheng1121&layout=compact&hide_border=true&bg_color=00000000&title_color=141413&text_color=55544F" height="164" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zackzheng1121/zackzheng1121/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zackzheng1121/zackzheng1121/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/zackzheng1121/zackzheng1121/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</p>
 
 ---
 
-## 🙋‍♂️我是誰?
-我現在是內湖高工控制科二年級的學生!
-
-**我還有一個學校用的帳號，在[這裡](https://github.com/zackzheng1121study)**
-
-[👀](https://github.com/zackzheng98)
-
-## 💻我主要在做什麼
-*  我主要在翻譯[revision-tool](https://github.com/zackzheng1121/revision-tool_zh_tw)
-
-## 📬怎麼聯絡我?
-gmail:zackzheng.1121@gmail.com
-
-discord:zackzheng_online
-
-web:https://zackzheng1121.github.io//
-
-## 🧩我的貢獻
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zackzheng1121/zackzheng1121/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zackzheng1121/zackzheng1121/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/zackzheng1121/zackzheng1121/output/github-contribution-grid-snake.svg">
-</picture>
-
-
-[![zackzheng1121's GitHub stats](https://github-readme-stats.vercel.app/api?username=zackzheng1121)](https://github.com/anuraghazra/github-readme-stats)
-[![zackzheng1121's top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=zackzheng1121)](https://github.com/anuraghazra/github-readme-stats)
----
-[Need English?](./readme_en.md)
+<p align="center">
+  <sub>Taipei, Taiwan · <a href="https://zack.siiway.org">zack.siiway.org</a> · <a href="./readme_en.md">English Version</a></sub>
+</p>

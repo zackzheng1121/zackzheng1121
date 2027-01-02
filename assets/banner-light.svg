@@ -1,0 +1,34 @@
+<svg width="880" height="176" viewBox="0 0 880 176" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Brand Z Mark from zack.siiway.org/assets/favicon.svg -->
+  <rect x="0" y="16" width="32" height="32" rx="8" fill="#141413"/>
+  <path d="M9.5 26H22.5L9.5 38H22.5" stroke="#FAF9F5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Quiet Context Line (sentence case, zero tracking) -->
+  <text x="44" y="36" fill="#6F6D66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang TC', 'Noto Sans TC', Helvetica, Arial, sans-serif" font-size="13" font-weight="400">Taipei · Control Engineering &amp; Security</text>
+
+  <!-- Editorial Display Name (weight 400 serif, solid primary) -->
+  <text x="0" y="100" fill="#141413" font-family="Georgia, 'Lora', 'Noto Serif TC', 'Times New Roman', serif" font-size="48" font-weight="400" letter-spacing="-0.8">Zack Zheng</text>
+
+  <!-- Plain Subtitle -->
+  <text x="0" y="136" fill="#55544F" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang TC', 'Noto Sans TC', Helvetica, Arial, sans-serif" font-size="15" font-weight="400">Student, CTF player, and open-source translator</text>
+
+  <!-- Quiet Hairline Divider -->
+  <line x1="616" y1="20" x2="616" y2="148" stroke="#141413" stroke-opacity="0.10" stroke-width="1"/>
+
+  <!-- Editorial Spec Index (32px rhythm on 4px grid, single terracotta accent) -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="400">
+    <text x="640" y="40" fill="#B5552F">01</text>
+    <text x="640" y="72" fill="#B5552F">02</text>
+    <text x="640" y="104" fill="#B5552F">03</text>
+    <text x="640" y="136" fill="#B5552F">04</text>
+  </g>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang TC', 'Noto Sans TC', Helvetica, Arial, sans-serif" font-size="14" font-weight="400">
+    <text x="672" y="40" fill="#141413">Security &amp; CTFs</text>
+    <text x="672" y="72" fill="#55544F">Open-source zh-TW</text>
+    <text x="672" y="104" fill="#55544F">Python · C# · C++</text>
+    <text x="672" y="136" fill="#6F6D66" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">zack.siiway.org</text>
+  </g>
+
+  <!-- Bottom Hairline -->
+  <line x1="0" y1="175.5" x2="880" y2="175.5" stroke="#141413" stroke-opacity="0.10" stroke-width="1"/>
+</svg>
