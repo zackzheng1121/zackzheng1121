@@ -61,9 +61,9 @@ You can find my notes and write-ups at [zack.siiway.org](https://zack.siiway.org
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,cs,cpp,ts,js,astro,dart,git&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,cs,cpp,ts,js,astro,dart,git&theme=light" />
-    <img alt="Tech Stack: Python, C#, C++, TypeScript, JavaScript, Astro, Dart, Git" src="https://skillicons.dev/icons?i=py,cs,cpp,ts,js,astro,dart,git&theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Ccs%2Ccpp%2Cts%2Cjs%2Castro%2Cdart%2Cgit&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Ccs%2Ccpp%2Cts%2Cjs%2Castro%2Cdart%2Cgit&theme=light" />
+    <img alt="Tech Stack: Python, C#, C++, TypeScript, JavaScript, Astro, Dart, Git" src="https://skillicons.dev/icons?i=py%2Ccs%2Ccpp%2Cts%2Cjs%2Castro%2Cdart%2Cgit&theme=light" />
   </picture>
 </p>
 
